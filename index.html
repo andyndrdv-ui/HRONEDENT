@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HR ONE — премиальный подбор персонала</title>
+  <meta name="description" content="HR ONE — премиальный подбор персонала. Точечный поиск, тщательный отбор, сопровождение до выхода и гарантийная замена." />
+  <meta name="theme-color" content="#121212" />
+  <meta property="og:title" content="HR ONE" />
+  <meta property="og:description" content="Премиальный подбор персонала. Точечный поиск, тщательный отбор, сопровождение." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og.png" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top" aria-label="HR ONE">
+        <img class="brand__logo" src="assets/HR_ONE_DENT_logo_transparent.svg" alt="HR ONE" />
+      </a>
+
+      <nav class="nav" aria-label="Навигация">
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a href="#roles">Кого подбираем</a>
+        <a href="#formats">Форматы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--ghost" href="#contacts">Обсудить задачу</a>
+        <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile" id="mobileMenu" hidden>
+      <div class="container mobile__inner">
+        <a href="#services">Услуги</a>
+        <a href="#process">Процесс</a>
+        <a href="#roles">Кого подбираем</a>
+        <a href="#formats">Форматы</a>
+        <a href="#contacts">Контакты</a>
+        <a class="btn btn--primary" href="#contacts">Оставить заявку</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Премиальный подбор персонала</p>
+          <h1 class="h1">HR ONE</h1>
+          <p class="lead">
+            Точечный поиск, строгий отбор и сопровождение кандидата до выхода.
+            Работаем аккуратно, конфиденциально и по договорённостям.
+          </p>
+
+          <div class="hero__bullets">
+            <div class="bullet"><span class="dot"></span><span>Закрытые вакансии от среднего и премиум‑сегмента</span></div>
+            <div class="bullet"><span class="dot"></span><span>Проверка мотивации, компетенций и рекомендаций</span></div>
+            <div class="bullet"><span class="dot"></span><span>Гарантийная замена по условиям проекта</span></div>
+          </div>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#contacts">Запросить подбор</a>
+            <a class="btn btn--ghost" href="#process">Посмотреть процесс</a>
+          </div>
+
+          <div class="trust">
+            <div class="trust__item">
+              <div class="trust__num">7–14</div>
+              <div class="trust__txt">дней до первых релевантных кандидатов*</div>
+            </div>
+            <div class="trust__item">
+              <div class="trust__num">3–6</div>
+              <div class="trust__txt">кандидатов в шорт‑лист</div>
+            </div>
+            <div class="trust__item">
+              <div class="trust__num">1</div>
+              <div class="trust__txt">ответственный менеджер на проект</div>
+            </div>
+          </div>
+          <p class="note">*Срок зависит от роли, региона и требований.</p>
+        </div>
+
+        <div class="hero__card">
+          <div class="card card--glass">
+            <div class="card__title">Быстрый бриф</div>
+            <p class="card__desc">Заполните 3 поля — мы вернёмся с планом поиска и сроками.</p>
+            <form id="briefForm" class="form">
+              <label>
+                <span>Роль / вакансия</span>
+                <input name="role" placeholder="Например: врач‑стоматолог, администратор" required />
+              </label>
+              <label>
+                <span>Город</span>
+                <input name="city" placeholder="Например: Москва" required />
+              </label>
+              <label>
+                <span>Контакт (телефон/Telegram)</span>
+                <input name="contact" placeholder="+7 … или @username" required />
+              </label>
+              <button class="btn btn--primary btn--full" type="submit">Отправить</button>
+              <p class="form__hint">Форма откроет письмо с готовым текстом. Почту можно заменить в <code>main.js</code>.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Услуги</h2>
+          <p class="muted">Собираем поиск под задачу: скорость, конфиденциальность, качество.</p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card">
+            <h3 class="h3">Точечный подбор</h3>
+            <p>Под конкретную роль и профиль. С фиксацией требований и критериев отказа.</p>
+          </article>
+          <article class="card">
+            <h3 class="h3">Закрытые вакансии</h3>
+            <p>Работаем деликатно: без лишнего шума, с защитой информации и репутации.</p>
+          </article>
+          <article class="card">
+            <h3 class="h3">Сопровождение</h3>
+            <p>Дожимаем до выхода: коммуникации, договорённости, контроль рисков.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="process">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Процесс</h2>
+          <p class="muted">Прозрачно: что делаем, когда, какие артефакты вы получаете.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step">
+            <div class="step__n">01</div>
+            <div class="step__c">
+              <div class="step__t">Бриф и профиль</div>
+              <div class="step__d">Согласуем компетенции, мотивацию, вилку, «красные флаги», KPI и сроки.</div>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step__n">02</div>
+            <div class="step__c">
+              <div class="step__t">Поиск и скрининг</div>
+              <div class="step__d">Воронка: источники + первичный отбор + проверка адекватности ожиданий.</div>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step__n">03</div>
+            <div class="step__c">
+              <div class="step__t">Шорт‑лист</div>
+              <div class="step__d">3–6 кандидатов с резюме, заметками и рисками. Вы выбираете, кого приглашать.</div>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step__n">04</div>
+            <div class="step__c">
+              <div class="step__t">Интервью и рекомендации</div>
+              <div class="step__d">Помогаем провести интервью по структуре + проверяем рекомендации при необходимости.</div>
+            </div>
+          </li>
+          <li class="step">
+            <div class="step__n">05</div>
+            <div class="step__c">
+              <div class="step__t">Оффер и выход</div>
+              <div class="step__d">Сопровождаем переговоры, фиксируем условия и контролируем выход в команду.</div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="roles">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Кого подбираем</h2>
+          <p class="muted">Можно менять под направление (DENT / MEDICAL / др.).</p>
+        </div>
+
+        <div class="chips">
+          <span class="chip">Врачи‑стоматологи</span>
+          <span class="chip">Ассистенты</span>
+          <span class="chip">Администраторы</span>
+          <span class="chip">Координаторы лечения</span>
+          <span class="chip">Управляющие</span>
+          <span class="chip">Маркетинг / продажи</span>
+          <span class="chip">Call‑центр</span>
+          <span class="chip">Старший персонал</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="formats">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="h2">Форматы работы</h2>
+          <p class="muted">Выберите понятную модель — мы объясним риски и сроки.</p>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card">
+            <h3 class="h3">Разовый подбор</h3>
+            <ul class="list">
+              <li>Фиксируем профиль роли</li>
+              <li>Шорт‑лист кандидатов</li>
+              <li>Сопровождение до выхода</li>
+            </ul>
+            <div class="card__footer">
+              <a class="btn btn--ghost" href="#contacts">Уточнить стоимость</a>
+            </div>
+          </article>
+          <article class="card card--accent">
+            <h3 class="h3">Ретейнер / абонентское сопровождение</h3>
+            <ul class="list">
+              <li>Постоянная воронка на 1–3 роли</li>
+              <li>Скорость закрытия выше</li>
+              <li>Прозрачная отчётность по этапам</li>
+            </ul>
+            <div class="card__footer">
+              <a class="btn btn--primary" href="#contacts">Обсудить условия</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <div class="cta">
+          <div class="cta__copy">
+            <h2 class="h2">Давайте обсудим задачу</h2>
+            <p class="muted">Ответим с планом поиска, сроками и форматом работы.</p>
+            <div class="cta__links">
+              <a class="btn btn--primary" href="mailto:hello@hrone.example?subject=HR%20ONE%20—%20заявка%20на%20подбор">Email</a>
+              <a class="btn btn--ghost" href="#" id="tgLink">Telegram</a>
+              <a class="btn btn--ghost" href="#" id="waLink">WhatsApp</a>
+            </div>
+            <p class="note">Замените контакты в <code>main.js</code> (email/Telegram/WhatsApp).</p>
+          </div>
+
+          <div class="cta__card card">
+            <div class="card__title">Контакты</div>
+            <div class="kv">
+              <div class="kv__k">Email</div>
+              <div class="kv__v">hello@hrone.example</div>
+              <div class="kv__k">Telegram</div>
+              <div class="kv__v">@hrone</div>
+              <div class="kv__k">WhatsApp</div>
+              <div class="kv__v">+7 900 000‑00‑00</div>
+            </div>
+            <div class="divider"></div>
+            <div class="small muted">
+              © <span id="year"></span> HR ONE. Все права защищены.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__brand">HR ONE</div>
+        <div class="footer__links">
+          <a href="#top">Наверх</a>
+          <a href="#services">Услуги</a>
+          <a href="#contacts">Контакты</a>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>
